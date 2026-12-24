@@ -1,0 +1,11 @@
+name: t
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  hi:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+    steps:
+      - run: echo hello
